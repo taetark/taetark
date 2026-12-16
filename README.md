@@ -1,7 +1,7 @@
 # 💫 Hello! :
-Hello! My name is Arien Alabar and I'm currently a second year Psychology Student with a minor in Computing Science & Bioinformatics. 
+Hey! My name is Arien Alabar and I'm currently a third year Psychology Student with a minor in Computing Science. 
 
-🪴I currently freelance in web design and am working towards my UX/UI certification.
+🪴 I currently freelance in web design and am working towards my UX/UI certification.
 
 🥬I've been coding since I was in middle school and my first ever project was in Scratch 😆
 
