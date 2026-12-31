@@ -1,7 +1,10 @@
-# 💫 Hello! :
-Hey! My name is Arien Alabar and I'm currently a third year Psychology Student with a minor in Computing Science. 
+# hi, I'm arien :) :
+Currently doing Psychology with Minor in Computing Science @ University of Alberta
 
-🪴 I currently freelance in web design and am working towards my UX/UI certification.
+I specialize in 
+- Accessibility
+- UX Research / UI Design
+- Front End Engineering
 
 🥬I've been coding since I was in middle school and my first ever project was in Scratch 😆
 
