@@ -1,4 +1,4 @@
-# hi, I'm arien :) :
+# hi, I'm arien :)
 Currently doing Psychology with Minor in Computing Science @ University of Alberta
 
 I specialize in 
